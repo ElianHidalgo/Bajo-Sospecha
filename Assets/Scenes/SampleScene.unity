@@ -486,8 +486,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 31747606}
-  - component: {fileID: 31747604}
-  - component: {fileID: 31747605}
   m_Layer: 0
   m_Name: ClassroomSystems
   m_TagString: Untagged
@@ -495,42 +493,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &31747604
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 31747603}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: feafaee4269b79d44b29a5fc6f6eed27, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  examDurationMinutes: 40
-  useTestTime: 0
-  testDurationSeconds: 60
-  timerText: {fileID: 1816129383}
-  examPanel: {fileID: 769597808}
-  statusText: {fileID: 1356938862}
---- !u!114 &31747605
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 31747603}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd3aa768b12817d4a9d22ff0cdcd7f4c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxSuspicion: 100
-  testIncrease: 10
-  suspicionFill: {fileID: 1282642360}
-  suspicionText: {fileID: 595550383}
-  discoveredMessage: {fileID: 857879412}
-  discoveredMessageDuration: 2.5
 --- !u!4 &31747606
 Transform:
   m_ObjectHideFlags: 0
@@ -1478,7 +1440,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 287607766}
-  - component: {fileID: 287607767}
   m_Layer: 0
   m_Name: PlayerDesk
   m_TagString: Untagged
@@ -1507,26 +1468,6 @@ Transform:
   - {fileID: 905225951}
   m_Father: {fileID: 941238452}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &287607767
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 287607765}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b1b76641d19cc264e8a4e912738a6616, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  sitPoint: {fileID: 1507159524}
-  standPoint: {fileID: 897392925}
-  interactionDistance: 2
-  player: {fileID: 1889340588}
-  playerMovement: {fileID: 1889340586}
-  playerController: {fileID: 1889340587}
-  playerAnimator: {fileID: 1058518155}
-  playerCamera: {fileID: 330585548}
 --- !u!1 &288727156
 GameObject:
   m_ObjectHideFlags: 0
@@ -1897,7 +1838,6 @@ GameObject:
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
   - component: {fileID: 330585547}
-  - component: {fileID: 330585548}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -2023,25 +1963,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!114 &330585548
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 330585543}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9ee8511bc001f54bbb70df37d2b9182, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  target: {fileID: 251433168}
-  offset: {x: 0, y: 2.8, z: -4.2}
-  firstPersonSeatedOffset: {x: 0, y: 0.05, z: -0.04}
-  positionSmoothTime: 0.12
-  lookHeight: 1.1
-  seatedLookDownAngle: 10
-  lookYaw: 0
 --- !u!1 &352668470
 GameObject:
   m_ObjectHideFlags: 0
@@ -4054,7 +3975,6 @@ GameObject:
   - component: {fileID: 905225950}
   - component: {fileID: 905225949}
   - component: {fileID: 905225948}
-  - component: {fileID: 905225947}
   m_Layer: 0
   m_Name: ExamPaper
   m_TagString: Untagged
@@ -4062,22 +3982,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &905225947
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 905225946}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af808be7a7f41974c82eb72f8e13c89d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  seatInteraction: {fileID: 287607767}
-  examTimer: {fileID: 31747604}
-  player: {fileID: 1889340588}
-  interactionDistance: 2
 --- !u!23 &905225948
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -4913,11 +4817,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a2c98dda490da0f4db3fd636085f027f, type: 3}
---- !u!95 &1058518155 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: a2c98dda490da0f4db3fd636085f027f, type: 3}
-  m_PrefabInstance: {fileID: 1058518154}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1058518156 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a2c98dda490da0f4db3fd636085f027f, type: 3}
@@ -6048,7 +5947,6 @@ GameObject:
   - component: {fileID: 1261446742}
   - component: {fileID: 1261446741}
   - component: {fileID: 1261446740}
-  - component: {fileID: 1261446739}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -6056,21 +5954,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1261446739
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1261446738}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e48c19b6fa65e1e4f8ef6a80c5d60884, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  seatInteraction: {fileID: 287607767}
-  examInteraction: {fileID: 905225947}
-  promptText: {fileID: 1530085976}
 --- !u!114 &1261446740
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8796,8 +8679,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1889340588}
   - component: {fileID: 1889340587}
-  - component: {fileID: 1889340586}
-  - component: {fileID: 1889340589}
   m_Layer: 0
   m_Name: Student
   m_TagString: Untagged
@@ -8805,25 +8686,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1889340586
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1889340585}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7bb57a475bbb1694e9fb1123472373ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  walkSpeed: 2.5
-  runSpeed: 5
-  rotationSpeed: 12
-  jumpHeight: 1.5
-  gravity: -9.81
-  animator: {fileID: 1058518155}
-  cameraTransform: {fileID: 330585546}
 --- !u!143 &1889340587
 CharacterController:
   m_ObjectHideFlags: 0
@@ -8866,22 +8728,6 @@ Transform:
   - {fileID: 251433168}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1889340589
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1889340585}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a2e34252164c4cc44b93aa2ca43961a9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  seatInteraction: {fileID: 287607767}
-  cameraFollow: {fileID: 330585548}
-  lookAngle: 30
-  lookSmoothSpeed: 8
 --- !u!1 &1899188978
 GameObject:
   m_ObjectHideFlags: 0
